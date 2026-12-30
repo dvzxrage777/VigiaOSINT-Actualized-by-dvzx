@@ -1,0 +1,6 @@
+{
+  "name": "VigiaOSINT — Inteligência em Vazamentos de Dados",
+  "description": "Plataforma moderna de OSINT e monitoramento de vazamentos de dados com consultas reais de e-mails, senhas via k-anonimato, domínios, IPs, nomes de usuário e catálogo global de incidentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
